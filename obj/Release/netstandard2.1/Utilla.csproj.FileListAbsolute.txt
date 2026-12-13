@@ -1,0 +1,9 @@
+C:\Users\owen2\Downloads\Utilla\bin\Release\netstandard2.1\Utilla.deps.json
+C:\Users\owen2\Downloads\Utilla\bin\Release\netstandard2.1\Utilla.dll
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.csproj.AssemblyReference.cache
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.IgnoresAccessChecksTo.cs
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.AssemblyInfoInputs.cache
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.AssemblyInfo.cs
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.csproj.CoreCompileInputs.cache
+C:\Users\owen2\Downloads\Utilla\obj\Release\netstandard2.1\Utilla.dll

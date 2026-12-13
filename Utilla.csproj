@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <Version>1.7.3</Version>
+    <Authors>imcrab</Authors>
+    <GamePath Condition="'$(GamePath)' == ''">D:\SteamLibrary\steamapps\common\Gorilla Tag</GamePath>
+    <ManagedPath>$(GamePath)\Gorilla Tag_Data\Managed</ManagedPath>
+    <BepInExPath>$(GamePath)\BepInEx\core</BepInExPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(BepInExPath)\BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExPath)\0Harmony.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\Assembly-CSharp.dll" Private="false" Publicize="true" />
+    <Reference Include="$(ManagedPath)\PhotonRealtime.dll" Private="false" Publicize="true" />
+    <Reference Include="$(ManagedPath)\Photon3Unity3D.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\PhotonUnityNetworking.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\Oculus.VR.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\Unity.Collections.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\Unity.Localization.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\UnityEngine.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\UnityEngine.UI.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
